@@ -94,7 +94,7 @@ class MainActivity : ComponentActivity() {
         try {
             val sdp = BluetoothHidDeviceAppSdpSettings(
                 "SWITCHPAD Gamepad", "Custom Bluetooth game controller", "SWITCHPAD",
-                BluetoothHidDevice.SUBCLASS1_GAMEPAD, HID_DESCRIPTOR
+                BluetoothHidDevice.SUBCLASS2_GAMEPAD, HID_DESCRIPTOR
             )
             service.registerApp(sdp, null, null, executor, callback)
         } catch (_: SecurityException) {
